@@ -1,0 +1,286 @@
+[
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": true,
+				"internalType": "uint256",
+				"name": "id",
+				"type": "uint256"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "nombre",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "bytes2",
+				"name": "pais_procedencia",
+				"type": "bytes2"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "fecha_registro",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "numero_expediente",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "titular",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "apoderado",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "seccion_tipo",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "seccion_texto",
+				"type": "string"
+			},
+			{
+				"indexed": false,
+				"internalType": "bytes2",
+				"name": "pais",
+				"type": "bytes2"
+			},
+			{
+				"indexed": true,
+				"internalType": "address",
+				"name": "autor",
+				"type": "address"
+			},
+			{
+				"indexed": false,
+				"internalType": "uint256",
+				"name": "ts",
+				"type": "uint256"
+			}
+		],
+		"name": "Registrado",
+		"type": "event"
+	},
+	{
+		"inputs": [
+			{
+				"components": [
+					{
+						"internalType": "string",
+						"name": "nombre",
+						"type": "string"
+					},
+					{
+						"internalType": "bytes2",
+						"name": "pais_procedencia",
+						"type": "bytes2"
+					},
+					{
+						"internalType": "string",
+						"name": "fecha_registro",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "numero_expediente",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "titular",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "apoderado",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "seccion_tipo",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "seccion_texto",
+						"type": "string"
+					},
+					{
+						"internalType": "bytes2",
+						"name": "pais",
+						"type": "bytes2"
+					}
+				],
+				"internalType": "struct RegistroMarcasFullV2.RegistroInput",
+				"name": "d",
+				"type": "tuple"
+			}
+		],
+		"name": "registrar",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "all",
+		"outputs": [
+			{
+				"internalType": "string[]",
+				"name": "nombres",
+				"type": "string[]"
+			},
+			{
+				"internalType": "bytes2[]",
+				"name": "paises_procedencia",
+				"type": "bytes2[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "fechas_registro",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "numeros_expediente",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "titulares",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "apoderados",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "secciones_tipo",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "secciones_texto",
+				"type": "string[]"
+			},
+			{
+				"internalType": "bytes2[]",
+				"name": "paises",
+				"type": "bytes2[]"
+			},
+			{
+				"internalType": "address[]",
+				"name": "autores",
+				"type": "address[]"
+			},
+			{
+				"internalType": "uint256[]",
+				"name": "ts",
+				"type": "uint256[]"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "string",
+				"name": "nombre",
+				"type": "string"
+			}
+		],
+		"name": "byNombre",
+		"outputs": [
+			{
+				"internalType": "string[]",
+				"name": "nombres",
+				"type": "string[]"
+			},
+			{
+				"internalType": "bytes2[]",
+				"name": "paises_procedencia",
+				"type": "bytes2[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "fechas_registro",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "numeros_expediente",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "titulares",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "apoderados",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "secciones_tipo",
+				"type": "string[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "secciones_texto",
+				"type": "string[]"
+			},
+			{
+				"internalType": "bytes2[]",
+				"name": "paises",
+				"type": "bytes2[]"
+			},
+			{
+				"internalType": "address[]",
+				"name": "autores",
+				"type": "address[]"
+			},
+			{
+				"internalType": "uint256[]",
+				"name": "ts",
+				"type": "uint256[]"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "count",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	}
+]
